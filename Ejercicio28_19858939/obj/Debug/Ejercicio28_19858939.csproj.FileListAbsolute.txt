@@ -1,0 +1,11 @@
+C:\Users\aliss\Desktop\Docentes\Prof.Arci\Practica_03\Ejercicio28_19858939\Ejercicio28_19858939\bin\Debug\Ejercicio28_19858939.exe.config
+C:\Users\aliss\Desktop\Docentes\Prof.Arci\Practica_03\Ejercicio28_19858939\Ejercicio28_19858939\bin\Debug\Ejercicio28_19858939.exe
+C:\Users\aliss\Desktop\Docentes\Prof.Arci\Practica_03\Ejercicio28_19858939\Ejercicio28_19858939\bin\Debug\Ejercicio28_19858939.pdb
+C:\Users\aliss\Desktop\Docentes\Prof.Arci\Practica_03\Ejercicio28_19858939\Ejercicio28_19858939\obj\Debug\Ejercicio28_19858939.csproj.AssemblyReference.cache
+C:\Users\aliss\Desktop\Docentes\Prof.Arci\Practica_03\Ejercicio28_19858939\Ejercicio28_19858939\obj\Debug\Ejercicio28_19858939.Form1.resources
+C:\Users\aliss\Desktop\Docentes\Prof.Arci\Practica_03\Ejercicio28_19858939\Ejercicio28_19858939\obj\Debug\Ejercicio28_19858939.Properties.Resources.resources
+C:\Users\aliss\Desktop\Docentes\Prof.Arci\Practica_03\Ejercicio28_19858939\Ejercicio28_19858939\obj\Debug\Ejercicio28_19858939.csproj.GenerateResource.cache
+C:\Users\aliss\Desktop\Docentes\Prof.Arci\Practica_03\Ejercicio28_19858939\Ejercicio28_19858939\obj\Debug\Ejercicio28_19858939.csproj.CoreCompileInputs.cache
+C:\Users\aliss\Desktop\Docentes\Prof.Arci\Practica_03\Ejercicio28_19858939\Ejercicio28_19858939\obj\Debug\Ejercicio28_19858939.exe
+C:\Users\aliss\Desktop\Docentes\Prof.Arci\Practica_03\Ejercicio28_19858939\Ejercicio28_19858939\obj\Debug\Ejercicio28_19858939.pdb
+C:\Users\aliss\Desktop\Docentes\Prof.Arci\Practica_03\Ejercicio28_19858939\Ejercicio28_19858939\obj\Debug\Ejercicio28_19858939.exe.config
